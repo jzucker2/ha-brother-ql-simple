@@ -1,0 +1,13 @@
+{
+  "domain": "brother_ql_simple",
+  "name": "Brother QL Simple",
+  "codeowners": ["@jzucker2"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/jzucker2/ha-brother-ql-simple",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/jzucker2/ha-brother-ql-simple/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
